@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ご予約 | La Maison</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">La Maison</a>
+                <nav class="nav">
+                    <a href="index.html">ホーム</a>
+                    <a href="menu.html">メニュー</a>
+                    <a href="about.html">レストランについて</a>
+                    <a href="contact.html">予約</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section style="padding: 140px 0 60px; background: var(--light);">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 16px;">ご予約</h1>
+            <p style="color: var(--text-light);">特別な時間を、La Maisonで</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px;">
+                <div class="reveal">
+                    <h2 style="font-size: 2rem; margin-bottom: 24px;">オンライン予約</h2>
+                    <form style="background: white; padding: 40px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); border-radius: 8px;">
+                        <div class="form-group">
+                            <label>お名前 <span style="color: red;">*</span></label>
+                            <input type="text" required placeholder="山田 太郎">
+                        </div>
+
+                        <div class="form-group">
+                            <label>フリガナ <span style="color: red;">*</span></label>
+                            <input type="text" required placeholder="ヤマダ タロウ">
+                        </div>
+
+                        <div class="form-group">
+                            <label>メールアドレス <span style="color: red;">*</span></label>
+                            <input type="email" required placeholder="example@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label>電話番号 <span style="color: red;">*</span></label>
+                            <input type="tel" required placeholder="03-1234-5678">
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                            <div class="form-group">
+                                <label>ご予約日 <span style="color: red;">*</span></label>
+                                <input type="date" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>ご予約時間 <span style="color: red;">*</span></label>
+                                <select required>
+                                    <option value="">選択してください</option>
+                                    <option>11:30</option>
+                                    <option>12:00</option>
+                                    <option>12:30</option>
+                                    <option>13:00</option>
+                                    <option>13:30</option>
+                                    <option>17:30</option>
+                                    <option>18:00</option>
+                                    <option>18:30</option>
+                                    <option>19:00</option>
+                                    <option>19:30</option>
+                                    <option>20:00</option>
+                                    <option>20:30</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>人数 <span style="color: red;">*</span></label>
+                            <select required>
+                                <option value="">選択してください</option>
+                                <option>1名</option>
+                                <option>2名</option>
+                                <option>3名</option>
+                                <option>4名</option>
+                                <option>5名</option>
+                                <option>6名</option>
+                                <option>7名以上（備考欄に記載）</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>ご希望コース</label>
+                            <select>
+                                <option value="">選択してください（任意）</option>
+                                <option>ランチ Aコース（¥3,800）</option>
+                                <option>ランチ Bコース（¥5,800）</option>
+                                <option>ランチ シェフおまかせコース（¥8,800）</option>
+                                <option>ディナー プレミアムコース（¥12,000）</option>
+                                <option>ディナー スペシャルコース（¥18,000）</option>
+                                <option>ディナー シェフのおまかせフルコース（¥25,000）</option>
+                                <option>アラカルト</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>お席のご希望</label>
+                            <select>
+                                <option value="">選択してください（任意）</option>
+                                <option>特になし</option>
+                                <option>窓側の席</option>
+                                <option>個室（要相談）</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>アレルギー・苦手な食材</label>
+                            <textarea rows="3" placeholder="特にない場合は「なし」とご記入ください"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>ご利用目的・ご要望</label>
+                            <textarea rows="4" placeholder="記念日、接待、その他ご要望などございましたらお書きください"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem;">予約内容を送信</button>
+
+                        <p style="color: var(--text-light); font-size: 0.9rem; margin-top: 20px; line-height: 1.8;">
+                            ※ご予約確定後、24時間以内に確認のメールをお送りいたします。<br>
+                            ※当日のご予約はお電話にてお問い合わせください。<br>
+                            ※キャンセルは前日までにご連絡ください。
+                        </p>
+                    </form>
+                </div>
+
+                <div class="reveal" style="transition-delay: 0.2s">
+                    <h2 style="font-size: 2rem; margin-bottom: 24px;">お電話でのご予約</h2>
+                    <div style="background: var(--light); padding: 32px; border-radius: 12px; margin-bottom: 24px;">
+                        <h3 style="margin-bottom: 16px;">電話予約</h3>
+                        <p style="font-size: 1.8rem; color: var(--accent); font-weight: 700; margin-bottom: 16px;">
+                            03-1234-5678
+                        </p>
+                        <p style="color: var(--text-light); line-height: 2;">
+                            受付時間: 10:00-21:00<br>
+                            定休日: 毎週火曜日
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light); padding: 32px; border-radius: 12px; margin-bottom: 24px;">
+                        <h3 style="margin-bottom: 16px;">アクセス</h3>
+                        <p style="color: var(--text-light); line-height: 2; margin-bottom: 16px;">
+                            〒107-0000<br>
+                            東京都港区〇〇1-2-3<br>
+                            La Maisonビル 2F
+                        </p>
+                        <p style="color: var(--text-light); line-height: 2;">
+                            <strong>最寄駅：</strong><br>
+                            東京メトロ日比谷線「六本木駅」3番出口より徒歩3分<br>
+                            都営大江戸線「六本木駅」6番出口より徒歩5分
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light); padding: 32px; border-radius: 12px; margin-bottom: 24px;">
+                        <h3 style="margin-bottom: 16px;">営業時間</h3>
+                        <p style="color: var(--text-light); line-height: 2; margin-bottom: 12px;">
+                            <strong>ランチ</strong><br>
+                            11:30-15:00 (L.O.14:00)
+                        </p>
+                        <p style="color: var(--text-light); line-height: 2;">
+                            <strong>ディナー</strong><br>
+                            17:30-22:00 (L.O.21:00)
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light); padding: 32px; border-radius: 12px;">
+                        <h3 style="margin-bottom: 16px;">ご予約にあたって</h3>
+                        <ul style="color: var(--text-light); line-height: 2; list-style-position: inside;">
+                            <li>2名様以上のご予約を推奨しております</li>
+                            <li>個室のご利用は4名様以上から承ります</li>
+                            <li>お子様連れのお客様は事前にご相談ください</li>
+                            <li>ドレスコードは特にございません</li>
+                            <li>駐車場はございませんので、公共交通機関をご利用ください</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>よくあるご質問</h2>
+                <p>ご予約前にご確認ください</p>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="reveal" style="background: var(--white); padding: 32px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);">
+                    <h4 style="font-size: 1.2rem; margin-bottom: 12px; color: var(--primary);">Q. キャンセル料はかかりますか？</h4>
+                    <p style="color: var(--text-light); line-height: 1.8;">
+                        A. 前日までのキャンセルは無料です。当日キャンセルの場合、コース料金の50%を申し受けます。
+                        無断キャンセルの場合は100%のキャンセル料が発生いたします。
+                    </p>
+                </div>
+
+                <div class="reveal" style="background: var(--white); padding: 32px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); transition-delay: 0.1s">
+                    <h4 style="font-size: 1.2rem; margin-bottom: 12px; color: var(--primary);">Q. 子供も利用できますか？</h4>
+                    <p style="color: var(--text-light); line-height: 1.8;">
+                        A. はい、お子様も大歓迎です。お子様用のメニューもご用意しておりますので、ご予約時にお申し付けください。
+                    </p>
+                </div>
+
+                <div class="reveal" style="background: var(--white); padding: 32px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); transition-delay: 0.2s">
+                    <h4 style="font-size: 1.2rem; margin-bottom: 12px; color: var(--primary);">Q. アレルギー対応は可能ですか？</h4>
+                    <p style="color: var(--text-light); line-height: 1.8;">
+                        A. はい、可能な限り対応させていただきます。ご予約時にアレルギー食材をお知らせください。
+                        ただし、重度のアレルギーの場合はお断りする場合がございます。
+                    </p>
+                </div>
+
+                <div class="reveal" style="background: var(--white); padding: 32px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); transition-delay: 0.3s">
+                    <h4 style="font-size: 1.2rem; margin-bottom: 12px; color: var(--primary);">Q. 個室はありますか？</h4>
+                    <p style="color: var(--text-light); line-height: 1.8;">
+                        A. はい、4〜8名様用の個室をご用意しております。記念日や接待などにご利用ください。
+                        個室料として別途5,000円を申し受けます。
+                    </p>
+                </div>
+
+                <div class="reveal" style="background: var(--white); padding: 32px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); transition-delay: 0.4s">
+                    <h4 style="font-size: 1.2rem; margin-bottom: 12px; color: var(--primary);">Q. ドレスコードはありますか？</h4>
+                    <p style="color: var(--text-light); line-height: 1.8;">
+                        A. 特に厳格なドレスコードはございませんが、スマートカジュアル程度の服装でお越しいただけますと幸いです。
+                        短パン、サンダル等はご遠慮ください。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>La Maison</h4>
+                    <p>本格フレンチの味わいを<br>心温まる空間で</p>
+                </div>
+                <div class="footer-section">
+                    <h4>メニュー</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">ホーム</a></li>
+                        <li><a href="menu.html">メニュー</a></li>
+                        <li><a href="about.html">レストランについて</a></li>
+                        <li><a href="contact.html">予約</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>営業時間</h4>
+                    <p>
+                        ランチ: 11:30-15:00 (L.O.14:00)<br>
+                        ディナー: 17:30-22:00 (L.O.21:00)<br>
+                        定休日: 毎週火曜日
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>お問い合わせ</h4>
+                    <p>
+                        TEL: 03-1234-5678<br>
+                        〒107-0000<br>
+                        東京都港区〇〇1-2-3
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 La Maison. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
